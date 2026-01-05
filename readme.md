@@ -118,11 +118,6 @@ The design prioritizes adaptability over specialization.
 
 ---
 
-## License
-
-This project is licensed under the MIT License.
-
----
 
 ## Notes
 
